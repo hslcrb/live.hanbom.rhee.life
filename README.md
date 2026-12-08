@@ -4,8 +4,17 @@
 
 - **[웹에서 3D 보기](https://live.hanbom.rhee.life/)**: 버튼을 누른 뒤 드래그 또는 방향키로 회전하고 스크롤이나 `+`/`-`로 확대합니다. WebGL을 쓸 수 없을 때는 같은 모델의 렌더를 표시합니다.
 - **[편집용 Blender 다운로드](https://live.hanbom.rhee.life/hanbom-exterior.blend)**: 3.47 MB. Blender 4.3.2에서 열기·편집 가능. 외부 이미지가 없어 그대로 열 수 있습니다.
-- [공개 범위와 모델 지문](PUBLICATION.md) · [빌드·배포](BUILD.md) · [개발기](DEVLOG.md)
 
 `exterior.glb`는 웹 렌더용입니다. `hanbom-exterior.blend`는 같은 외관을 새 장면에 넣어 저장한 편집용입니다. 기존 프로젝트의 사진·실내·주변 지형·Git 이력을 포함하지 않습니다.
 
 별도 표시하지 않은 자체 제작물에는 포괄적 오픈소스 라이선스를 부여하지 않았습니다. Three.js는 MIT 라이선스의 별도 의존성입니다.
+
+![공개 외관 모델의 렌더](preview.webp)
+
+## 문서 안내
+
+| 문서 | 담은 내용 |
+| --- | --- |
+| [공개 범위](PUBLICATION.md) | 포함·제외 항목과 배포 파일의 크기·SHA-256 |
+| [빌드·배포](BUILD.md) | 로컬 실행, 자동 빌드, 배포 후 확인 순서 |
+| [개발기](DEVLOG.md) | V88에서 공개용 모델을 만든 과정과 운영 전환 결과 |
